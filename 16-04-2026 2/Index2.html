@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">    
+    <title>FlexBox Grid</title>
+    <link href="https://fonts.googleapis.com/css?family=Handlee" rel="stylesheet">
+    <link rel="stylesheet" href="css/flexboxgrid.min.css">
+    <link rel="stylesheet" href="css/style_index.css">
+ 
+  
+  <script type="text/javascript">
+    function muestra(capa) {
+    var capas = document.getElementsByTagName("div")
+    for(var i=0; i<capas.length; i++) {
+    if(capas[i].className == "articulo visible")
+    capas[i].className = "articulo oculto";
+    }
+    var elemento = document.getElementById(capa);
+    elemento.className = "articulo visible";
+    }    
+    </script>
+
+</head>
+<body>
+    <div class="container">
+        <header class="row">
+                <div class="col-xs-12 col-sm-4">
+                    <div class="logo">
+                        <h1>Mark zuckerberg</h1>
+                    </div>
+                </div>
+
+        </header>
+   
+        <section class="row">
+        <div class="col-xs-12 col-sm-9 last-xs first-sm">
+                <article>
+                <div id="arti1" class="articulo visible">
+                    <h1>Quien es</h1>
+                    <a><img src="imagenes/mark.jpg" alt="Mark Zuckerberg" height="500"></a>
+                    <p>Mark Zuckerberg es un empresario y programador estadounidense, nacido en 1984 en el área de Long Island, Nueva York.
+                        Es el fundador y director ejecutivo de Facebook, la red social más grande del mundo.</p>
+                </div>
+                
+                <div id="arti2" class="articulo oculto"> 
+
+                    <h1>Porque creo facebook <a><img src="imagenes/facebook.png" alt="logo" height="450"></a></h1>
+                        Mark Zuckerberg es un empresario y programador estadounidense, nacido en 1984 en el área de Long Island, Nueva York.
+                        Es el fundador y director ejecutivo de Facebook, la red social más grande del mundo.</p>
+                </div>
+
+                <div id="arti3" class="articulo oculto">
+                    <h1>Cual fue su inspiracion</h1>
+                    <p>La inspiración de Mark Zuckerberg para crear Facebook provino de su interés por la tecnología y su deseo de conectar a las personas.
+                        Durante su tiempo en la universidad, observó que los estudiantes tenían dificultades para mantenerse en contacto y compartir información de manera eficiente.
+                        Esto lo llevó a desarrollar una plataforma que facilitara la comunicación y la conexión entre amigos y conocidos.</p>
+                </div>
+
+                <div id="arti4" class="articulo oculto">
+                    <h1>Experiencia profesional</h1>
+                    <p>Mark Zuckerberg comenzó su carrera profesional en 2004 cuando fundó Facebook. Desde entonces, ha liderado la empresa como director ejecutivo y ha supervisado su crecimiento y expansión a nivel mundial. Bajo su liderazgo, Facebook se ha convertido en una de las empresas de tecnología más grandes y exitosas del mundo, con una amplia gama de productos y servicios relacionados con las redes sociales, la publicidad digital y la realidad virtual.</p>
+                </div>
+
+                <div id="arti5" class="articulo oculto">
+                    <h1>Curiosidades</h1>
+                    <ol>
+                        <li>Mark Zuckerberg es conocido por su estilo de vida sencillo y su enfoque en la innovación tecnológica.</li>
+                        <hr>
+                        <li>A pesar de ser uno de los hombres más ricos del mundo, se ha comprometido a donar la mayor parte de su fortuna a causas benéficas a través de la iniciativa "The Giving Pledge".</li>
+                        <hr>
+                        <li>Zuckerberg es un apasionado de la tecnología y ha mostrado interés en proyectos relacionados con la inteligencia artificial, la realidad virtual y la exploración espacial.</li>
+                        <hr>
+                        <li>En 2010, Mark Zuckerberg fue nombrado Persona del Año por la revista Time, reconociendo su impacto en la forma en que las personas se comunican y comparten información en línea.</li>
+                        <hr>
+                        <li>A lo largo de su carrera, Zuckerberg ha enfrentado desafíos y controversias relacionados con la privacidad de los usuarios y la gestión de datos en Facebook, lo que ha llevado a un mayor escrutinio por parte de reguladores y legisladores en todo el mundo.</li>
+                    </ol>
+                    
+                </div>
+
+                <div id="arti6" class="articulo oculto">
+                    <h1>Biografía</h1>
+                    <p>He sacado esta de esta pagina: 
+                    <a href="https://es.wikipedia.org/wiki/Mark_Zuckerberg">Wikipedia</a></p>
+                </div>
+                
+            </article>  
+        </div>
+        <div class="col-xs-12 col-sm-3">
+            <aside>
+                    <h1>Artículos</h1>
+                        <h3><a href="#" onclick="muestra('arti1')">Quien es</a></h3>
+                        <h3><a href="#" onclick="muestra('arti2')">Porque creo facebook</a></h3>
+                        <h3><a href="#" onclick="muestra('arti3')">Cual fue su inspiracion</a></h3>
+                        <h3><a href="#" onclick="muestra('arti4')">Experiencia profesional</a></h3>
+                        <h3><a href="#" onclick="muestra('arti5')">Curiosidades</a></h3>
+                        <h3><a href="#" onclick="muestra('arti6')">Biografia</a></h3>
+            </aside>
+        </div>
+    </section>
+    
+ </section>
+    <footer class="row">
+        <div class="col-xs-12">
+            <div class="footer">
+                <p>Mi personaje de la informatica</p>
+            </div>
+        </div>
+    </footer>
+    </div>
+    <!--                FINAL FOOTER            -->
+</body>
+</html>
+
